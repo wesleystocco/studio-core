@@ -1,0 +1,12 @@
+node_modules
+.next
+.data
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+
+# anotações internas do projeto
+docs/escopo.md
